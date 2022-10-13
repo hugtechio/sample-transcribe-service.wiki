@@ -84,11 +84,20 @@ https://stripe.com/docs/testing
 1) Click "Developers" (on the top and right) then, Click "Webhooks" (on the left pane), then, Click "Add an endpoint"
 <img src="https://user-images.githubusercontent.com/10077078/195621736-8ec64e23-70dd-4d98-b3d9-dcc49d7c4efc.png" width="860">
 
+<br />
+<br />
+
 2) Enter the URL. then Click "Select events" to choose related to the Checkout category.
 This URL will be replaced later.
 
 <img src="https://user-images.githubusercontent.com/10077078/195621844-7e9cafb9-37e0-4198-b1b0-1cf534a9adae.png" width="860">
 <img src="https://user-images.githubusercontent.com/10077078/195621869-d2426ae5-4bc6-4a84-8645-cc2f58693a8b.png" width="860">
 
+<br />
+<br />
+
 3) Click "Add endpoint"
 <img src="https://user-images.githubusercontent.com/10077078/195621880-c6616d6e-a422-4bba-8d08-888ee8e7fd8e.png" width="860">
+
+<br />
+<br />
