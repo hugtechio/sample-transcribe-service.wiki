@@ -101,3 +101,7 @@ This URL will be replaced later.
 
 <br />
 <br />
+<br />
+<br />
+
+**Good job! You could create your first product :)**
