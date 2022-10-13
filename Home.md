@@ -1,14 +1,11 @@
 Welcome to the sample-transcribe-service wiki!
 
+## Workshop Agenda
+[Agenda](https://github.com/hugtechio/sample-transcribe-service/wiki/Sample-transcribe-service)
 
-- 2. [Create your first Stripe product](https://github.com/hugtechio/sample-transcribe-service/wiki/Create-your-first-product)
-
-<ul>
-  <li>Top level page
-    <ul>
-      <li>[1. Create your first product on Stripe](https://github.com/hugtechio/sample-transcribe-service/wiki/Create-your-first-product-(Stripe))</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+## Development steps
+- 1. [Create your first Stripe product](https://github.com/hugtechio/sample-transcribe-service/wiki/Create-your-first-product)
+- 2. [Connect Stripe and AWS](https://example.com)
+- 3. [Configure event passing system](https://example.com)
+- 4. [Create workflow](https://example.com)
 
