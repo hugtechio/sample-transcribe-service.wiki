@@ -6,6 +6,8 @@ This content is also things to be used at the [AWS community workshop in Haarlem
 ## Workshop Agenda
 [Agenda](https://github.com/hugtechio/sample-transcribe-service/wiki/0.-Sample-transcribe-service)
 
+Try it step by step along section number.
+
 
 # JP
 イベントドリブンの世界へようこそ
@@ -14,5 +16,9 @@ This content is also things to be used at the [AWS community workshop in Haarlem
 
 ## ワークショップアジェンダ
 [アジェンダ](https://github.com/hugtechio/sample-transcribe-service/wiki/J-0.-Sample-transcribe-service)
+
+セクション番号に沿って一歩一歩試してみてください。
+
+日本語版のワークショップドキュメントは **J** から始まるページです。 
 
 
